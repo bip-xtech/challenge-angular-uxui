@@ -126,6 +126,9 @@ Interface Angular moderna que permita ao contador:
 
 ### 1. Iniciar API Mock
 
+- Baixar este repositório para obter o diretório `/api-mock`
+- Executar servidor mock:
+
 ```bash
 cd api-mock
 npm install
@@ -140,7 +143,7 @@ npm start     # Inicia servidor em localhost:3000
 3. Execute o request "Login" para obter o token
 4. Teste os demais endpoints
 
-Documentação da API em: [API-DOCS](/api-mock/API-DOCS.md)
+> Documentação da API em: [API-DOCS](/api-mock/API-DOCS.md)
 
 ---
 
